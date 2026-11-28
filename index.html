@@ -7,6 +7,33 @@
   <meta name="description" content="Кадастровые работы, геодезия, юридическое сопровождение сделок с недвижимостью, строительство в Тюмени и области.">
   <link rel="stylesheet" href="style.css">
 </head>
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+const lightboxCaption = document.getElementById('lightboxCaption');
+
+document.querySelectorAll('.doc-item').forEach(item => {
+  item.addEventListener('click', () => {
+    lightboxImg.src = item.dataset.full;
+    lightboxCaption.textContent = item.querySelector('.doc-caption').textContent;
+    lightbox.hidden = false;
+    document.body.style.overflow = 'hidden'; // блокируем прокрутку страницы
+  });
+});
+
+function closeLightbox() {
+  lightbox.hidden = true;
+  lightboxImg.src = '';
+  document.body.style.overflow = '';
+}
+
+document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+lightbox.addEventListener('click', e => {
+  if (e.target === lightbox) closeLightbox(); // клик мимо картинки
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && !lightbox.hidden) closeLightbox();
+});
+
 <body>
   <header>
     <div class="container">
