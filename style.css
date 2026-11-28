@@ -130,10 +130,11 @@ footer { background: #1a4d2e; color: #ccc; padding: 24px 0; text-align: center; 
 }
 
 .doc-item img {
-  display: block;
+   display: block;
   width: 100%;
-  aspect-ratio: 3 / 4; /* одинаковая высота всех миниатюр */
-  object-fit: cover;
+  height: 220px;
+  object-fit: contain;
+  background: #fff;
 }
 
 .doc-caption {
