@@ -184,3 +184,24 @@ footer { background: #1a4d2e; color: #ccc; padding: 24px 0; text-align: center; 
 .lightbox[hidden] {
   display: none !important;
 }
+
+.logo-link {
+  text-decoration: none;
+  display: inline-block;
+}
+
+.site-nav {
+  display: flex;
+  flex-direction: column;  /* меню в столбик */
+  gap: 8px;
+  text-align: right;
+}
+
+.site-nav a {
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.site-nav a:hover {
+  opacity: 0.8;
+}
