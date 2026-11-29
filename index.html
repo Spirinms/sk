@@ -17,14 +17,16 @@
 /* ==== Мобильная версия ==== */
 @media (max-width: 768px) {
   /* Логотип: не вылезает за экран */
-  .logo {
-    max-width: 100%;
+  .logo,
+  .logo img {
+    max-width: 100% !important;
+    width: auto !important;
   }
   .logo img {
-    max-height: 55px;
-    max-width: 100%;
-    height: auto;
+    height: auto !important;
+    max-height: 50px !important;
   }
+
 
   /* Меню: пункты в строку */
   nav {
