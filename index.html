@@ -146,6 +146,19 @@
         </div>
       </div>
     </section>
+<style>
+.docs-section { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+.docs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; }
+.doc-item { border: none; background: #fff; padding: 0; cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.12); transition: transform 0.2s; }
+.doc-item:hover { transform: translateY(-4px); }
+.doc-item img { display: block; width: 100%; height: 220px; object-fit: contain; background: #fff; }
+.doc-caption { display: block; padding: 10px; font-size: 14px; text-align: center; color: #333; }
+.lightbox { position: fixed; inset: 0; z-index: 9999; background: rgba(0,0,0,0.9); align-items: center; justify-content: center; flex-direction: column; padding: 40px; display: none; }
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 95%; max-height: 88vh; border-radius: 6px; box-shadow: 0 0 30px rgba(0,0,0,0.5); }
+.lightbox-close { position: absolute; top: 20px; right: 25px; font-size: 42px; line-height: 1; color: #fff; background: none; border: none; cursor: pointer; }
+.lightbox-caption { color: #ccc; margin-top: 15px; font-size: 16px; }
+</style>
 
 <section class="docs-section">
   <h2>Подтверждающие документы</h2>
@@ -169,7 +182,7 @@
   </div>
 </section>
 
-<div class="lightbox" id="lightbox" hidden>
+<div class="lightbox" id="lightbox">
   <button class="lightbox-close" id="lightboxClose" aria-label="Закрыть">&times;</button>
   <img src="" alt="" id="lightboxImg">
   <div class="lightbox-caption" id="lightboxCaption"></div>
@@ -184,22 +197,21 @@ document.querySelectorAll('.doc-item').forEach(item => {
   item.addEventListener('click', () => {
     lightboxImg.src = item.dataset.full;
     lightboxCaption.textContent = item.querySelector('.doc-caption').textContent;
-    lightbox.hidden = false;
+    lightbox.classList.add('open');
     document.body.style.overflow = 'hidden';
   });
 });
 
 function closeLightbox() {
-  lightbox.hidden = true;
+  lightbox.classList.remove('open');
   lightboxImg.src = '';
   document.body.style.overflow = '';
 }
 
 document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
 lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && !lightbox.hidden) closeLightbox(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox(); });
 </script>
-
     <section id="contacts" class="section">
       <div class="container">
         <h2>Контакты</h2>
