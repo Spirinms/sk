@@ -36,25 +36,28 @@
 header .logo { color: #2a6db5; }
 nav a:hover { color: #4da3e0; }
 
-/* Hero: светло-голубая заливка */
-.hero { background: linear-gradient(135deg, #f3f9fe, #e4f1fb); }
-.hero h1 { color: #2a6db5; }
-.hero p { color: #2a6db5; }
-.stat-num { color: #4da3e0; }
+/* Hero: голубая заливка как у футера, текст белый */
+.hero {
+  background: #4da3e0;
+}
+.hero h1 { color: #fff; }
+.hero p { color: #fff; }
+.stat-num { color: #fff; }
+.stat-label { color: rgba(255, 255, 255, 0.85); }
 
-/* Кнопки: голубая рамка, наведение — заливка */
-.btn,
-.btn-outline {
+/* Кнопки на голубом фоне: белая рамка, при наведении — белая заливка и голубой текст */
+.hero .btn,
+.hero .btn-outline {
   background: transparent;
-  border: 2px solid #4da3e0;
-  color: #4da3e0;
+  border: 2px solid #fff;
+  color: #fff;
   border-radius: 8px;
   transition: background .2s, color .2s;
 }
-.btn:hover,
-.btn-outline:hover {
-  background: #4da3e0;
-  color: #fff;
+.hero .btn:hover,
+.hero .btn-outline:hover {
+  background: #fff;
+  color: #2a6db5;
 }
 
 /* Заголовки и акценты */
