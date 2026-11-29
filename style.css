@@ -205,3 +205,19 @@ footer { background: #1a4d2e; color: #ccc; padding: 24px 0; text-align: center; 
 .site-nav a:hover {
   opacity: 0.8;
 }
+
+nav.site-nav {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px;
+  text-align: right;
+}
+
+nav.site-nav a {
+  display: block !important;
+  margin-right: 0 !important;
+}
+  
+#services, #documents, #contacts {
+  scroll-margin-top: 90px; /* высота шапки + небольшой запас */
+}
