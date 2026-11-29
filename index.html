@@ -23,6 +23,47 @@
   height: 70px;             /* подгони под свой размер */
   width: auto;
 }
+/* ==== Сине-голубая палитра ==== */
+
+/* Шапка */
+header .logo { color: #153e6e; }
+nav a:hover { color: #2477c2; }
+
+/* Hero: голубая заливка, синий текст */
+.hero { background: linear-gradient(135deg, #eef6fd, #e2effa); }
+.hero h1 { color: #153e6e; }
+.hero p { color: #153e6e; }
+.stat-num { color: #2477c2; }
+
+/* Обе кнопки: прозрачные с синей рамкой, при наведении — сплошная синяя заливка и белый текст */
+.btn,
+.btn-outline {
+  background: transparent;
+  border: 2px solid #2477c2;
+  color: #2477c2;
+  border-radius: 8px;
+  transition: background .2s, color .2s;
+}
+.btn:hover,
+.btn-outline:hover {
+  background: #2477c2;
+  color: #fff;
+}
+
+/* Заголовки и акценты */
+.section h2 { color: #153e6e; }
+.service-group-title { border-bottom: 2px solid #d6e9f7; color: #2477c2; }
+.service-card h4 { color: #153e6e; }
+.card-link { color: #2477c2; }
+.contact-info a { color: #2477c2; }
+.breadcrumbs a { color: #2477c2; }
+.service-hero h1 { color: #153e6e; }
+.service-text h2 { color: #153e6e; }
+.service-text h3 { color: #2477c2; }
+.service-form-wrapper h2 { color: #153e6e; }
+
+/* Футер: тёмно-синий */
+footer { background: #153e6e; color: #cfe0f0; }
 </style>
 <body>
 <header>
