@@ -14,6 +14,27 @@
   nav a { display: block; margin: 0; }
   nav a { color: #2a6db5; }
   #services, #documents, #contacts { scroll-margin-top: 110px; }
+/* ==== Мобильная версия ==== */
+@media (max-width: 768px) {
+  /* Логотип: не вылезает за экран */
+  .logo {
+    max-width: 100%;
+  }
+  .logo img {
+    max-height: 55px;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Меню: пункты в строку */
+  nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 16px;
+  }
+}
 </style>
 
 </head>
