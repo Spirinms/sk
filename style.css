@@ -31,7 +31,7 @@ nav a:hover { color: var(--accent); }
   display: block;
   height: 70px;
   width: auto;
-  max-width: 45vw;   /* страховка: логотип не шире 45% экрана */
+  max-width: 60vw;   /* страховка: логотип не шире 60% экрана */
 }
 
 /* Секции-якоря не прячутся под sticky-шапкой */
