@@ -32,7 +32,15 @@ nav a:hover { color: #2c7a4b; }
     max-width: 55vw;
   }
 }
-
+  /* Меню: пункты в строку */
+  nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 16px;
+  }
+}
 /* Секции-якоря не прячутся под sticky-шапкой */
 #services, #documents, #contacts { scroll-margin-top: 110px; }
 
