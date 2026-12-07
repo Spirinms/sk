@@ -10,11 +10,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 <style>
+  nav { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+  nav a { display: block; margin: 0; }
+  nav a { color: #2a6db5; }
+  #services, #documents, #contacts { scroll-margin-top: 110px; }
   .site-logo {
     display: block;
     height: 70px;
     width: auto;
-    max-width: 45vw;          /* страховка: не шире 45% экрана */
+    max-width: 80vw;          /* страховка: не шире 80% экрана */
   }
   @media (max-width: 600px) {
     .site-logo {
