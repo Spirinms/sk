@@ -18,22 +18,11 @@
   nav a { display: block; margin: 0; }
   nav a { color: #2a6db5; }
   #services, #documents, #contacts { scroll-margin-top: 110px; }
-  .site-logo {
-    display: block;
-    height: 70px;
-    width: auto;
-    max-width: 80vw;          /* страховка: не шире 80% экрана */
-  }
+
   @media (max-width: 600px) {
     .site-logo {
       height: 70px;           /* явная высота — не auto, чтобы не схлопнулся, это размер логотипа в мобильной версии*/
       max-width: 80vw;
-    }
-    header nav {
-      display: flex;          /* меню в строчку, независимо от style.css */
-      flex-direction: row;
-      flex-wrap: wrap;
-      gap: 14px;
     }
   }
 </style>
