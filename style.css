@@ -14,8 +14,9 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: 'Tektur', Arial, sans-serif; line-height: 1.6; color: #333; }
 .container { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
-/* Двухколоночный блок: сроки и стоимость слева, форма справа */
+/* Сроки слева + форма справа */
 .service-pricing { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; align-items: start; }
+.service-hero .btn { margin-top: 16px; }
 
 
 /* ===== Header (общий для ВСЕХ страниц — главная и услуги выглядят одинаково) ===== */
@@ -129,7 +130,7 @@ footer { background: var(--accent); color: #f0f0f0; padding: 24px 0; text-align:
     font-size: 0.95rem;    white-space: nowrap; }     /* сам пункт не переносится на вторую строку */
  .service-pricing { grid-template-columns: 1fr;}
 
-  .site-logo { height: 60px; max-width: 75vw; }
+  .site-logo { height: 70px; max-width: 80vw; }
   .hero h1 { font-size: 1.5rem; }
   .hero-stats { gap: 24px; }
   .stat-num { font-size: 1.5rem; }
