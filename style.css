@@ -20,10 +20,16 @@ nav a:hover { color: #2c7a4b; }
   height: 60px;
 }
 
+.site-logo {
+  display: block;
+  height: 60px;
+  width: auto;
+  max-width: 45vw;   /* не шире 45% экрана */
+}
 @media (max-width: 600px) {
   .site-logo {
-    width: 200px;   /* влезает на экран 360px рядом с меню */
-    height: 31px;   /* 200 × 40/255 */
+    height: 40px;
+    max-width: 55vw;
   }
 }
 
