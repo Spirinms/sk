@@ -1,16 +1,23 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
+<link rel="icon" type="image/svg+xml" href="Images/favicon.svg">
+<link rel="icon" type="image/png" href="Images/favicon.png">
+<link rel="apple-touch-icon" href="Images/favicon.png">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Вынос границ в натуру — Кадастр и Гео</title>
   <meta name="description" content="Восстановление границ земельного участка на местности по координатам из ЕГРН.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
     <div class="container">
-      <a href="index.html" class="logo">Кадастр&Гео</a>
+      <a class="logo" href="index.html">
+        <img src="Images/logo.svg" alt="Смарт кадастр" class="site-logo"></a>
       <nav>
         <a href="index.html">Главная</a>
         <a href="index.html#services">Услуги</a>
@@ -23,50 +30,55 @@
   <main>
     <section class="service-hero">
       <div class="container">
-        <nav class="breadcrumbs">
+        <div class="breadcrumbs">
           <a href="index.html">Главная</a> /
           <a href="index.html#services">Услуги</a> /
           <a href="index.html#services">Геодезические работы</a> /
           <span>Вынос границ в натуру</span>
-        </nav>
+        </div>
         <h1>Вынос границ в натуру</h1>
         <p class="service-intro">Восстановление границ земельного участка на местности по координатам из ЕГРН.</p>
+        <a href="#order-form" class="btn">Оставить заявку на эту услугу</a>
       </div>
     </section>
 
-    <section class="section service-content">
-      <div class="container service-layout">
+    <section class="section">
+      <div class="container">
         <div class="service-text">
           <h2>Описание услуги</h2>
           <p>Здесь подробно опишите, что входит в услугу «Вынос границ в натуру». Расскажите, в каких случаях она нужна, какие документы требуются от клиента, какие сроки выполнения, что получает клиент на выходе.</p>
-          
+
           <h3>Что входит</h3>
           <ul>
             <li>Пункт 1 — опишите этап работ</li>
             <li>Пункт 2 — опишите этап работ</li>
             <li>Пункт 3 — опишите этап работ</li>
           </ul>
-          
+
           <h3>Когда нужна эта услуга</h3>
           <p>Опишите типичные ситуации, в которых требуется данная услуга.</p>
-          
+
           <h3>Что нужно от клиента</h3>
           <ul>
             <li>Документ 1</li>
             <li>Документ 2</li>
             <li>Документ 3</li>
           </ul>
-          
-          <h3>Сроки и стоимость</h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="service-form">
+      <div class="container service-pricing">
+        <div class="service-text">
+          <h2>Сроки и стоимость</h2>
           <p>Укажите ориентировочные сроки и от чего зависит стоимость.</p>
-          
-          <a href="#order-form" class="btn">Оставить заявку на эту услугу</a>
         </div>
 
         <aside class="service-form-wrapper" id="order-form">
           <h2>Заявка</h2>
           <p class="form-service-name">Услуга: <strong>Вынос границ в натуру</strong></p>
-          <form action="https://formspree.io/f/ТВОЙ_КОД" method="POST">
+          <form>
             <input type="hidden" name="_subject" value="Заявка: Вынос границ в натуру">
             <input type="hidden" name="service" value="Вынос границ в натуру">
             <input type="text" name="name" placeholder="Ваше имя" required>
@@ -82,8 +94,9 @@
 
   <footer>
     <div class="container">
-      <p>&copy; 2026 Кадастр&Гео. Все права защищены.</p>
+      <p>&copy; 2026 Кадастр&amp;Гео. Все права защищены.</p>
     </div>
   </footer>
+  <script src="form.js"></script>
 </body>
 </html>
