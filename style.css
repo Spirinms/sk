@@ -118,7 +118,7 @@ footer { background: var(--accent); color: #f0f0f0; padding: 24px 0; text-align:
 @media (max-width: 768px) {
   header .container { flex-direction: column; gap: 10px; }
   /* Меню на мобильном — в строчку */
-  nav { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; }
+  nav { flex-direction: row !important; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; }
   .site-logo { height: 44px; max-width: 55vw; }
   .hero h1 { font-size: 1.5rem; }
   .hero-stats { gap: 24px; }
