@@ -1,4 +1,4 @@
-  const API_URL = "https://functions.yandexcloud.net/ВАШ_ID_ФУНКЦИИ";
+  const API_URL = "https://functions.yandexcloud.net/d4eh95forkv3bla3tju7;
   document.addEventListener("DOMContentLoaded", function () {
     const form = document.querySelector("form");
     if (!form) return;
