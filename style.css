@@ -127,8 +127,8 @@ footer { background: var(--accent); color: #f0f0f0; padding: 24px 0; text-align:
     align-items: center;
     justify-content: center;
     min-height: 44px;
-    padding: 8px 4px;        /* раньше было 10px 14px — вот что раздувало строку */
-    font-size: 0.9rem;
+    padding: 8px 5px;        /* раньше было 10px 14px — вот что раздувало строку */
+    font-size: 0.95rem;
     white-space: nowrap;     /* сам пункт не переносится на вторую строку */
   .site-logo { height: 60px; max-width: 75vw; }
   .hero h1 { font-size: 1.5rem; }
