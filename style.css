@@ -16,10 +16,15 @@ nav a:hover { color: #2c7a4b; }
 .logo-link { text-decoration: none; display: inline-block; }
 .site-logo {
   display: block;
-  height: auto;
-  width: auto;
-  max-height: 70px;   /* на десктопе — как было */
-  max-width: 50vw;    /* на мобильном: не шире половины экрана */
+  width: 383px;   /* 60px высоты × 255/40 — честные пропорции */
+  height: 60px;
+}
+
+@media (max-width: 600px) {
+  .site-logo {
+    width: 200px;   /* влезает на экран 360px рядом с меню */
+    height: 31px;   /* 200 × 40/255 */
+  }
 }
 
 /* Секции-якоря не прячутся под sticky-шапкой */
