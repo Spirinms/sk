@@ -50,8 +50,11 @@
   gap: 15px;
  }
 .site-logo {
-  height: 70px;             /* подгони под свой размер */
+  display: block;
+  height: auto;
   width: auto;
+  max-height: 70px;   /* на десктопе — как было */
+  max-width: 50vw;    /* на мобильном: не шире половины экрана */
 }
 /* ==== Светло-голубая палитра ==== */
 
