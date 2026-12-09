@@ -128,9 +128,9 @@ footer { background: var(--accent); color: #f0f0f0; padding: 24px 0; text-align:
  .service-pricing { grid-template-columns: 1fr;}
 
   .site-logo { height: 70px; max-width: 80vw; }
-  .hero { padding: 30px 0; }
+  .hero { padding: 35px 0; }
   .hero p { margin-bottom: 16px; }
-  .hero h1 { font-size: 1.5rem; }
+  .hero h1 { font-size: 1.75rem; }
   .hero-stats { gap: 20px; }
   .stat-num { font-size: 1.5rem; }
   .service-cards { grid-template-columns: 1fr; }
