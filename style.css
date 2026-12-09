@@ -39,10 +39,10 @@ nav a:hover { color: var(--accent-dark); }
 }
 
 /* Секции-якоря не прячутся под sticky-шапкой */
-#services, #documents, #contacts { scroll-margin-top: 100px; }
+#services, #documents, #contacts { scroll-margin-top: 90px; }
 
 /* ===== Hero ===== */
-.hero { padding: 50px 0; text-align: center; background: linear-gradient(120deg, #f8fafc, var(--accent-soft)); }
+.hero { padding: 30px 0; text-align: center; background: linear-gradient(50deg, #f8fafc, var(--accent-soft)); }
 .hero h1 { font-size: 2rem; margin-bottom: 10px; color: var(--accent-dark); }
 .hero p { font-size: 1.1rem; color: #555; margin-bottom: 20px; }
 .hero-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
@@ -128,9 +128,11 @@ footer { background: var(--accent); color: #f0f0f0; padding: 24px 0; text-align:
  .service-pricing { grid-template-columns: 1fr;}
 
   .site-logo { height: 70px; max-width: 80vw; }
-  .hero h1 { font-size: 1.5rem; }
-  .hero-stats { gap: 24px; }
-  .stat-num { font-size: 1.5rem; }
+  .hero { padding: 24px 0; }
+  .hero p { margin-bottom: 16px; }
+  .hero h1 { font-size: 1.35rem; }
+  .hero-stats { gap: 16px; }
+  .stat-num { font-size: 1.25rem; }
   .service-cards { grid-template-columns: 1fr; }
   .contacts-layout { grid-template-columns: 1fr; }
   .service-layout { grid-template-columns: 1fr; }
