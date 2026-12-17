@@ -266,7 +266,75 @@ button[type="submit"] {
 
 <section id="documents" class="section">    
 <section class="docs-section">
-  <h2>Подтверждающие документы</h2>
+  <h2>Коротко о главном</h2>
+<!-- ===== ПРЕЗЕНТАЦИЯ: ДОПУСКИ ===== -->
+<style>
+.sk-pres-btn{
+  display:inline-flex;align-items:center;gap:10px;
+  background:#1b3a5c;color:#fff;border:2px solid #35b6e9;border-radius:10px;
+  padding:14px 22px;font-size:16px;cursor:pointer;transition:.2s;
+}
+.sk-pres-btn:hover{background:#24507d;transform:translateY(-2px)}
+.sk-pres-btn .tri{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:34px;height:34px;border-radius:50%;background:#35b6e9;flex:none;
+}
+.sk-pres-modal{
+  display:none;position:fixed;inset:0;z-index:9999;
+  background:rgba(10,20,32,.9);padding:24px;
+}
+.sk-pres-box{position:relative;width:100%;height:100%;max-width:1200px;margin:0 auto}
+.sk-pres-box iframe{
+  width:100%;height:100%;border:0;border-radius:12px;background:#fff;
+  box-shadow:0 8px 40px rgba(0,0,0,.5);
+}
+.sk-pres-close{
+  position:absolute;top:-14px;right:-14px;width:40px;height:40px;
+  border-radius:50%;border:0;background:#35b6e9;color:#fff;
+  font-size:22px;cursor:pointer;z-index:2;
+}
+.sk-pres-close:hover{background:#24507d}
+</style>
+
+<button class="sk-pres-btn" onclick="skOpenPres(event)">
+  <span class="tri">▶</span>
+  Презентация: допуски и подтверждение квалификации
+</button>
+
+<div class="sk-pres-modal" id="skPresModal" onclick="if(event.target===this)skClosePres()">
+  <div class="sk-pres-box">
+    <button class="sk-pres-close" onclick="skClosePres()" aria-label="Закрыть">×</button>
+    <iframe id="skPresFrame" title="Презентация — подтверждающие документы и допуски"
+            allowfullscreen></iframe>
+  </div>
+</div>
+
+<script>
+function skOpenPres(e){
+  if(e) e.stopPropagation();
+  var pdf = '/Images/prezentaciya-dopuski.pdf?v=1';
+  var f = document.getElementById('skPresFrame');
+  // если PDF.js установлен — открываем брендированный просмотрщик, нет — нативный
+  fetch('/js/pdfjs/web/viewer.html', {method:'HEAD'})
+    .then(function(r){
+      f.src = r.ok
+        ? '/js/pdfjs/web/viewer.html?file=' + encodeURIComponent(pdf) + '#page=1&zoom=page-fit'
+        : pdf;
+    })
+    .catch(function(){ f.src = pdf; });
+  document.getElementById('skPresModal').style.display = 'block';
+  document.body.style.overflow = 'hidden';
+}
+function skClosePres(){
+  document.getElementById('skPresModal').style.display = 'none';
+  document.getElementById('skPresFrame').src = 'about:blank';
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape') skClosePres();
+});
+</script>
+<!-- ===== /ПРЕЗЕНТАЦИЯ ===== -->
 
   
   <div class="docs-grid">
