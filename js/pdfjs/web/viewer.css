@@ -8292,3 +8292,18 @@ dialog :link {
     display: none;
   }
 }
+/* =====================================================
+   Брендинг тулбара PDF.js под СМАРТ КАДАСТР
+   Скопируйте содержимое этого файла В КОНЕЦ js/pdfjs/web/viewer.css
+   (или добавьте <link rel="stylesheet" href="../pdfjs-branding.css">
+   в viewer.html после строки с viewer.css)
+   ===================================================== */
+
+:root{
+  --main-color: #0A1F33;              /* фирменный тёмно-синий */
+  --toolbar-bg-color: #0A1F33;        /* фон панели инструментов */
+  --toolbar-icon-bg-color: rgba(255,255,255,.12);
+  --sidebar-bg-color: #10283F;        /* фон панели миниатюр */
+}
+/* спрятать «скачать» и «печать» — посетитель остаётся на сайте */
+.toolbarButton#download, .toolbarButton#print { display: none !important; }
